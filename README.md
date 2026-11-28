@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0009-palindrome-number) |
 | [0067-add-binary](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0067-add-binary) |
 | [0204-count-primes](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0204-count-primes) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0507-perfect-number](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
@@ -101,9 +102,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0067-add-binary) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0405-convert-a-number-to-hexadecimal) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0067-add-binary) |
+| [0405-convert-a-number-to-hexadecimal](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0405-convert-a-number-to-hexadecimal) |
 | [0476-number-complement](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0476-number-complement) |
 <!---LeetCode Topics End-->
