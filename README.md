@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [1512-number-of-good-pairs](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1512-number-of-good-pairs) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [1837-sum-of-digits-in-base-k](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1837-sum-of-digits-in-base-k) |
 | [2413-smallest-even-multiple](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/2413-smallest-even-multiple) |
 ## Number Theory
 |  |
