@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0009-palindrome-number) |
+| [0067-add-binary](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0067-add-binary) |
 | [0204-count-primes](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0204-count-primes) |
 | [0507-perfect-number](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0507-perfect-number) |
 | [1281-subtract-the-product-and-sum-of-digits-of-an-integer](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1281-subtract-the-product-and-sum-of-digits-of-an-integer) |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0067-add-binary](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0067-add-binary) |
 | [1894-find-the-student-that-will-replace-the-chalk](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1894-find-the-student-that-will-replace-the-chalk) |
 | [1929-concatenation-of-array](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/1929-concatenation-of-array) |
 ## Hash Table
@@ -95,4 +97,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0169-majority-element) |
+## String
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0067-add-binary) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0067-add-binary](https://github.com/Rushabh-2006/Leetcode_Practice_questions/tree/master/0067-add-binary) |
 <!---LeetCode Topics End-->
